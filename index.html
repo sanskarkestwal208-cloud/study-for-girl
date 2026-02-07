@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Girly Study Checklist 💖</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ffb3ba, #ffdfba, #ffffba);
+            color: #d63384;
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            text-align: center;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.5);
+            font-weight: 600;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .topic {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 15px 0;
+            padding: 10px;
+            background: linear-gradient(45deg, #ffe4e1, #ffb6c1);
+            border-radius: 15px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+        }
+        .topic:hover {
+            transform: scale(1.02);
+        }
+        .topic.completed {
+            opacity: 0.7;
+        }
+        .topic.completed .title {
+            text-decoration: line-through;
+            color: #888;
+        }
+        .checkbox {
+            margin-right: 10px;
+            transform: scale(1.5);
+        }
+        .title {
+            flex: 1;
+            font-size: 1.5em;
+            font-weight: 400;
+        }
+        .watch-btn {
+            background: #ff69b4;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.2em;
+            font-weight: 300;
+            transition: background 0.3s;
+        }
+        .watch-btn:hover {
+            background: #ff1493;
+        }
+        .link {
+            margin-top: 5px;
+            font-size: 0.9em;
+            color: #d63384;
+            word-break: break-all;
+            font-weight: 300;
+        }
+        .progress {
+            margin-top: 20px;
+            font-size: 1.2em;
+            font-weight: 400;
+        }
+        .hearts {
+            position: absolute;
+            top: 10%;
+            left: 10%;
+            font-size: 2em;
+            opacity: 0.5;
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        @media (max-width: 600px) {
+            .topic {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .watch-btn {
+                margin-top: 10px;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hearts">💖✨💕</div>
+    <h1>Girly Study Checklist 💖</h1>
+    <div class="container">
+        <div class="progress">Progress: <span id="progress">0</span>/16 completed ✨</div>
+        <div class="topic" data-id="1">
+            <input type="checkbox" class="checkbox" id="check1">
+            <div class="title">1. DAILY BIAS</div>
+            <button class="watch-btn" onclick="watchVideo('https://youtu.be/4siOMJgHXYk?si=yrIx-SBqfT2dpqRR')">Watch Video 🎥</button>
+            <div class="link">Link: https://youtu.be/4siOMJgHXYk?si=yrIx-SBqfT2dpqRR</div>
+        </div>
+        <div class="topic" data-id="2">
+            <input type="checkbox" class="checkbox" id="check2">
+            <div class="title">2. TIMEFRAME AND TOP-DOWN ANALYSIS</div>
+            <button class="watch-btn" onclick="watchVideo('https://youtu.be/lCJ3SQXaQds?si=6nqDVLDV6siPdiH7')">Watch Video 🎥</button>
+            <div class="link">Link: https://youtu.be/lCJ3SQXaQds?si=6nqDVLDV6siPdiH7</div>
+        </div>
+        <div class="topic" data-id="3">
+            <input type="checkbox" class="checkbox" id="check3">
+            <div class="title">3. SUPPORT AND RESISTANCE</div>
+            <button class="watch-btn" onclick="watchVideo('https://youtu.be/8-x2S8owxYQ?si=cBsVByJ3am2utkpl')">Watch Video 🎥</button>
+            <div class="link">Link: https://youtu.be/8-x2S8owxYQ?si=cBsVByJ3am2utkpl</div>
+        </div>
+        <div class="topic" data-id="4">
+            <input type="checkbox" class="checkbox" id="check4">
+            <div class="title">4. TREND</div>
+            <button class="watch-btn" onclick="watchVideo('https://youtu.be/BONTuuxhujk?si=y-rz8-3oN-9mYI8V')">Watch Video 🎥</button>
+            <div class="link">Link: https://youtu.be/BONTuuxhujk?si=y-rz8-3oN-9mYI8V</div>
+        </div>
+        <div class="topic" data-id="5">
+            <input type="checkbox" class="checkbox" id="check5">
+            <div class="title">5. CANDLESTICK</div>
+            <button class="watch-btn" onclick="watchVideo('https://youtu.be/RTlRUFNts0Y?si=Vbgj-LVlM6ZGyKnL')">Watch Video 🎥</button>
+            <div class="link">Link: https://youtu.be/RTlRUFNts0Y?si=Vbgj-LVlM6ZGyKnL</div>
+        </div>
+        <div class="topic" data-id="6">
+            <input type="checkbox" class="checkbox" id="check6">
+            <div class="title">6. MARKET STRUCTURE</div>
+            <button class="watch-btn" onclick="watchVideo('https://youtu.be/pBqjCsQ3YS0?si=Ux-A7Y1HefBnPvqb')">Watch Video 🎥</button>
+            <div class="link">Link: https://youtu.be/pBqjCsQ3YS0?si=Ux-A7Y1HefBnPvqb</div>
+        </div>
+        <div class="topic" data-id="7">
+            <input type="checkbox" class="checkbox" id="check7">
+            <div class="title">7. LIQUIDITY</div>
+            <button class="watch-btn" onclick="watchVideo('https://youtu.be/W5VPyhgwWsQ?si=Jcc81xv96F-M8B3V')">Watch Video 🎥</button>
+            <div class="link">Link: https://youtu.be/W5VPyhgwWsQ?si=Jcc81xv96F-M8B3V</div>
+        </div>
+        <div class="topic" data-id="8">
+            <input type="checkbox" class="checkbox" id="check8">
+            <div class="title">8. ADVANCED LIQUIDITY</div>
+            <button class="watch-btn" onclick="watchVideo('https://youtu.be/t8WxLNp6dEU?si=3KG39-TueiOQBZqz')">Watch Video 🎥</button>
+            <div class="link">Link: https://youtu.be/t8WxLNp6dEU?si=3KG39-TueiOQBZqz</div>
+        </div>
+        <div class="topic" data-id="9">
+            <input type="checkbox" class="checkbox" id="check9">
+            <div class="title">9. TIME</div>
+            <button class="watch-btn" onclick="watchVideo('https://youtu.be/9A0YUxFtB8c?si=wljg4k-l9A2gCrhk')">Watch Video 🎥</button>
+            <div class="link">Link: https://youtu.be/9A0YUxFtB8c?si=wljg4k-l9A2gCrhk</div>
+        </div>
+        <div class="topic" data-id="10">
+            <input type="checkbox" class="checkbox" id="check10">
+            <div class="title">10. FAIR VALUE GAP</div>
+            <button class="watch-btn" onclick="watchVideo('https://youtu.be/8MflBA9AVLU?si=uVrenQERw0hXhBlf')">Watch Video 🎥</button>
+            <div class="link">Link: https://youtu.be/8MflBA9AVLU?si=uVrenQERw0hXhBlf</div>
+        </div>
+        <div class="topic" data-id="11">
+            <input type="checkbox" class="checkbox" id="check11">
+            <div class="title">11. INVERSE FAIR VALUE GAP</div>
+            <button class="watch-btn" onclick="watchVideo('https://youtu.be/uDJI2AbyyCs?si=UitKcBDQqZHxgnIz')">Watch Video 🎥</button>
+            <div class="link">Link: https://youtu.be/uDJI2AbyyCs?si=UitKcBDQqZHxgnIz</div>
+        </div>
+        <div class="topic" data-id="12">
+            <input type="checkbox" class="checkbox" id="check12">
+            <div class="title">12. ORDER BLOCK</div>
+            <button class="watch-btn" onclick="watchVideo('https://youtu.be/8ZRh7pXg_sU?si=fgOIwwJnbvjyOuvI')">Watch Video 🎥</button>
+            <div class="link">Link: https://youtu.be/8ZRh7pXg_sU?si=fgOIwwJnbvjyOuvI</div>
+        </div>
+        <div class="topic" data-id="13">
+            <input type="checkbox" class="checkbox" id="check13">
+            <div class="title">13. PREMIUM AND DISCOUNT</div>
+            <button class="watch-btn" onclick="watchVideo('https://youtu.be/HXbvgyRz5bM?si=Zq-sPESgMHOtuOx3')">Watch Video 🎥</button>
+            <div class="link">Link: https://youtu.be/HXbvgyRz5bM?si=Zq-sPESgMHOtuOx3</div>
+        </div>
+        <div class="topic" data-id="14">
+            <input type="checkbox" class="checkbox" id="check14">
+            <div class="title">14. EQUILIBRIUM</div>
+            <button class="watch-btn" onclick="watchVideo('https://youtu.be/wzq2AMsoJKY?si=oNSTKyInflFQOZ2B')">Watch Video 🎥</button>
+            <div class="link">Link: https://youtu.be/wzq2AMsoJKY?si=oNSTKyInflFQOZ2B</div>
+        </div>
+        <div class="topic" data-id="15">
+            <input type="checkbox" class="checkbox" id="check15">
+            <div class="title">15. ADVANCED IMBALANCE</div>
+            <button class="watch-btn" onclick="watchVideo('https://youtu.be/PlsHO33j6B8?si=8uWTjhdui-w9iEq2')">Watch Video 🎥</button>
+            <div class="link">Link: https://youtu.be/PlsHO33j6B8?si=8uWTjhdui-w9iEq2</div>
+        </div>
+        <div class="topic" data-id="16">
+            <input type="checkbox" class="checkbox" id="check16">
+            <div class="title">16. FALSE BREAKOUT</div>
+            <button class="watch-btn" onclick="watchVideo('https://youtu.be/ScxDvXVX5yc?si=oCjHY1Ncb-1pGscM')">Watch Video 🎥</button>
+            <div class="link">Link: https://youtu.be/ScxDvXVX5yc?si=oCjHY1Ncb-1pGscM</div>
+        </div>
+    </div>
+    <script>
+        function watchVideo(url) {
+            window.open(url, '_blank');
+        }
+
+        const checkboxes = document.querySelectorAll('.checkbox');
+        const progressSpan = document.getElementById('progress');
+
+        function updateProgress() {
+            const checked = document.querySelectorAll('.checkbox:checked').length;
+            progressSpan.textContent = checked;
+        }
+
+        function loadProgress() {
+            checkboxes.forEach(cb => {
+                const id = cb.id;
+                if (localStorage.getItem(id) === 'true') {
+                    cb.checked = true;
+                    cb.closest('.topic').classList.add('completed');
+                }
+            });
+            updateProgress();
+        }
+
+        checkboxes.forEach(cb => {
+            cb.addEventListener('change', () => {
+                const topic = cb.closest('.topic');
+                if (cb.checked) {
+                    topic.classList.add('completed');
+                    localStorage.setItem(cb.id, 'true');
+                } else {
+                    topic.classList.remove('completed');
+                    localStorage.removeItem(cb.id);
+                }
+                updateProgress();
+            });
+        });
+
+        loadProgress();
+    </script>
+</body>
+</html>
